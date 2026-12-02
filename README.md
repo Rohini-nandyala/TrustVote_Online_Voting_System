@@ -55,7 +55,7 @@ TrustVote/
 cd server
 npm install
 node utils/seedData.js   # Seeds sample locations, elections, candidates, and demo accounts
-npm start
+npm start/npm run dev
 ```
 
 ### 2. Frontend Setup (New Terminal)
